@@ -1,7 +1,7 @@
 [package]
 group = "org.vibevm.sdd"
 name = "vibespeckit"
-version = "1.0.15"
+version = "1.0.16"
 kind = "flow"
 epoch = 1
 format = "normal"

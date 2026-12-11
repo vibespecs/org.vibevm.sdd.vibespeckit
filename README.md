@@ -8,10 +8,10 @@ Read the feature's specification, clarify open questions, then use its plan and 
 
 | Package | Kind | Install / pin | Purpose |
 | --- | --- | --- | --- |
-| `speckit` | `flow` | `flow:org.vibevm.sdd/speckit@=1.0.15` | Read-only classic Spec Kit discovery without touching the upstream checkout. |
-| `vibespeckit` | `flow` | `flow:org.vibevm.sdd/vibespeckit@=1.0.15` | Enhanced Spec Kit feature-evidence flow (`vsk` / `vsk-*`) and optional role guidance. |
+| `speckit` | `flow` | `flow:org.vibevm.sdd/speckit@=1.0.16` | Read-only classic Spec Kit discovery without touching the upstream checkout. |
+| `vibespeckit` | `flow` | `flow:org.vibevm.sdd/vibespeckit@=1.0.16` | Enhanced Spec Kit feature-evidence flow (`vsk` / `vsk-*`) and optional role guidance. |
 | `specify-cli` | `app` | `vibe install -g org.vibevm.sdd/specify-cli@=1.4.8` | Isolated upstream GitHub Spec Kit `1.4.8` CLI (`specify`) on Vibe's app `PATH`. |
-| `vibesdd` | `flow` | `flow:org.vibevm.sdd/vibesdd@=1.0.15` | Native VibeSDD workflow and reviewed graduation from Spec Kit. |
+| `vibesdd` | `flow` | `flow:org.vibevm.sdd/vibesdd@=1.0.16` | Native VibeSDD workflow and reviewed graduation from Spec Kit. |
 
 ## Declaring a source
 
